@@ -1,0 +1,454 @@
+
+        @import url('https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap');
+ 
+        * {
+            margin: 0;
+            padding: 0;
+            border: 0;
+            text-decoration: none;
+            box-sizing: border-box;
+        }
+ 
+        :root {
+            --cor-principal: #FF0004;
+            --cor-secundaria: #F96851;
+            --cor-fundo: #FFFFF3;
+            --cor-texto: #000000;
+            --cor-texto-secundario: #9B9B9B;
+        }        
+        
+        
+        body {
+            background-color: var(--cor-fundo);
+            font-family: "Inter", sans-serif;
+            min-height: 100vh;
+            display: flex;
+        }
+ 
+        /* ===== SIDEBAR ===== */
+        aside {
+            width: 200px;
+            min-height: 100vh;
+            background-color: var(--cor-principal);
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            padding-top: 20px;
+            flex-shrink: 0;
+        }
+ 
+        .logo {
+            color: var(--cor-fundo);
+            font-size: 22px;
+            font-weight: 900;
+            letter-spacing: 1px;
+            padding: 0 22px;
+            margin-bottom: 35px;
+            line-height: 1.1;
+        }
+ 
+        aside nav {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            gap: 2px;
+        }
+ 
+        aside nav a {
+            color: var(--cor-fundo);
+            font-weight: 700;
+            font-size: 15px;
+            padding: 13px 22px;
+            letter-spacing: 1px;
+            transition: background-color 0.2s;
+            display: block;
+            width: 100%;
+        }
+ 
+        aside nav a:hover {
+            background-color: rgba(0,0,0,0.12);
+        }
+ 
+        aside nav a.ativo {
+            background-color: var(--cor-fundo);
+            color: var(--cor-texto);
+            border-radius: 0 25px 25px 0;
+            width: calc(100% - 10px);
+            font-weight: 800;
+        }
+ 
+        /* ===== PERFIL NA SIDEBAR ===== */
+        .perfil-usuario {
+            margin-top: auto;
+            width: 100%;
+            padding: 15px;
+        }
+ 
+        .perfil-card {
+            background-color: rgba(0,0,0,0.2);
+            border-radius: 10px;
+            padding: 12px;
+        }
+ 
+        .perfil-topo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+ 
+        .perfil-avatar {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            background-color: #bbb;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            overflow: hidden;
+            border: 2px solid var(--cor-fundo);
+        }
+ 
+        .perfil-info p {
+            color: var(--cor-fundo);
+            font-weight: 700;
+            font-size: 13px;
+        }
+ 
+        .perfil-info span {
+            color: var(--cor-secundaria);
+            font-size: 11px;
+            font-weight: 600;
+        }
+ 
+        .perfil-nivel {
+            color: var(--cor-fundo);
+            font-size: 11px;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+ 
+        .barra-xp-wrapper {
+            width: 100%;
+            height: 8px;
+            background-color: rgba(0,0,0,0.3);
+            border-radius: 10px;
+            overflow: hidden;
+            margin-bottom: 5px;
+        }
+ 
+        .barra-xp-preenchida {
+            width: 63%;
+            height: 8px;
+            background-color: #F5C518;
+            border-radius: 10px;
+        }
+ 
+        .perfil-xp-texto {
+            color: var(--cor-fundo);
+            font-size: 10px;
+            text-align: right;
+        }
+ 
+        /* ===== CONTEÚDO PRINCIPAL ===== */
+        main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+ 
+        .area-conteudo {
+            flex: 1;
+            background-color: var(--cor-fundo);
+            padding: 30px 35px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+ 
+        /* ===== CARD PRINCIPAL ===== */
+        .card-pontos {
+            background-color: var(--cor-principal);
+            border-radius: 16px;
+            padding: 30px;
+            width: 100%;
+            max-width: 520px;
+        }
+ 
+        /* ===== TÍTULO PONTOS E BADGES ===== */
+        .titulo-card {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 25px;
+        }
+ 
+        .titulo-card .trofeu {
+            font-size: 22px;
+        }
+ 
+        .titulo-card h2 {
+            color: var(--cor-fundo);
+            font-size: 18px;
+            font-weight: 700;
+        }
+ 
+        /* ===== SEÇÃO NÍVEL + XP ===== */
+        .secao-nivel {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            margin-bottom: 20px;
+        }
+ 
+        /* ESCUDO */
+        .escudo {
+            width: 110px;
+            height: 120px;
+            flex-shrink: 0;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+ 
+        .escudo img {
+            width: 110px;
+            height: 120px;
+            position: absolute;
+            top: 0;
+            left: 0;
+            object-fit: contain;
+        }
+ 
+        .escudo-texto {
+            position: relative;
+            text-align: center;
+            z-index: 1;
+            margin-top: 10px;
+        }
+ 
+        .escudo-texto span {
+            display: block;
+            color: var(--cor-fundo);
+            font-size: 28px;
+            font-weight: 900;
+            margin-top: -20px;
+        }
+ 
+        .escudo-texto p {
+            color: var(--cor-fundo);
+            font-size: 13px;
+            font-weight: 700;
+        }
+ 
+        /* XP */
+        .info-xp {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+ 
+        .info-xp h1 {
+            color: var(--cor-fundo);
+            font-size: 42px;
+            font-weight: 900;
+            line-height: 1;
+        }
+ 
+        .info-xp p {
+            color: rgba(255,255,243,0.7);
+            font-size: 12px;
+        }
+ 
+        /* ===== BARRA DE PROGRESSO ===== */
+        .secao-progresso {
+            margin-bottom: 25px;
+        }
+ 
+        .progresso-label {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+ 
+        .progresso-label span {
+            color: var(--cor-fundo);
+            font-size: 12px;
+            font-weight: 600;
+        }
+ 
+        .barra-progresso {
+            width: 100%;
+            height: 10px;
+            background-color: rgba(0,0,0,0.3);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+ 
+        .barra-progresso-preenchida {
+            width: 63%;
+            height: 10px;
+            background-color: #F5C518;
+            border-radius: 10px;
+        }
+ 
+        /* ===== SEPARADOR ===== */
+        .separador {
+            width: 100%;
+            height: 1px;
+            background-color: rgba(255,255,243,0.2);
+            margin-bottom: 20px;
+        }
+ 
+        /* ===== BADGES ===== */
+        .secao-badges h3 {
+            color: var(--cor-fundo);
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+ 
+        .badges-cabecalho {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+ 
+        .badges-cabecalho a {
+            color: rgba(255,255,243,0.7);
+            font-size: 12px;
+            font-weight: 500;
+            text-decoration: none;
+            transition: color 0.2s;
+        }
+ 
+        .badges-cabecalho a:hover {
+            color: var(--cor-fundo);
+        }
+ 
+        .badges-lista {
+            display: flex;
+            gap: 14px;
+        }
+ 
+        .badge-item {
+            width: 58px;
+            height: 58px;
+            border-radius: 50%;
+            background-color: rgba(0,0,0,0.25);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            transition: transform 0.2s;
+            cursor: pointer;
+        }
+ 
+        .badge-item:hover {
+            transform: scale(1.1);
+        }
+ 
+        .badge-item.vazio {
+            background-color: rgba(0,0,0,0.15);
+        }
+ 
+        /* ===== FOOTER ===== */
+        footer {
+            background-color: var(--cor-principal);
+            padding: 15px 35px;
+            text-align: right;
+        }
+ 
+        footer p {
+            color: var(--cor-fundo);
+            font-size: 16px;
+        }
+ 
+        /* ===== RESPONSIVO ===== */
+        @media (max-width: 768px) {
+            body {
+                flex-direction: column;
+            }
+ 
+            aside {
+                width: 100%;
+                min-height: auto;
+                flex-direction: row;
+                flex-wrap: wrap;
+                padding: 12px 15px;
+                align-items: center;
+                gap: 10px;
+            }
+ 
+            .logo {
+                margin-bottom: 0;
+                padding: 0;
+            }
+ 
+            aside nav {
+                flex-direction: row;
+                flex-wrap: wrap;
+                width: 100%;
+                gap: 4px;
+            }
+ 
+            aside nav a {
+                padding: 7px 14px;
+                font-size: 12px;
+                width: auto;
+            }
+ 
+            aside nav a.ativo {
+                border-radius: 20px;
+                width: auto;
+            }
+ 
+            .perfil-usuario {
+                margin-top: 0;
+                padding: 10px 15px;
+                width: 100%;
+            }
+ 
+            .perfil-card {
+                display: flex;
+                align-items: center;
+                gap: 15px;
+                padding: 10px;
+            }
+ 
+            .barra-xp-wrapper,
+            .perfil-xp-texto,
+            .perfil-nivel {
+                display: none;
+            }
+ 
+            .area-conteudo {
+                padding: 20px 15px;
+            }
+ 
+            footer {
+                text-align: center;
+            }
+        }
+ 
+        @media (max-width: 426px) {
+            .secao-nivel {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 15px;
+            }
+ 
+            .info-xp h1 {
+                font-size: 32px;
+            }
+ 
+            .badges-lista {
+                flex-wrap: wrap;
+            }
+        }
